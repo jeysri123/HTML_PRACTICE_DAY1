@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Enrollment Form</title>
+</head>
+<body>
+    
+
+        <h1>Course Enrollment Form</h1>
+        <p>Join the right course to build your future</p>
+
+        <form>
+
+            <label for="studentname">Student Name *</label><br>
+            <input typr="text" id="studentname" name="studentname" placeholder="Enter your full name" required><br><br>
+            <label for="email">Email *</label><br>
+            <input typr="email" id="email" name="email" placeholder="Enter your email address" required><br><br>
+            <label for="phone">Phone *</label><br>
+            <input typr="phone" id="phone" name="phone" placeholder="Enter your phone number" required><br><br>
+            <label for="dob">Date of Birth *</label><br>
+            <input typr="date" id="dob" name="dob" placeholder="dd-mm-yyyy" required><br><br>
+
+            <label for="course">Course *</label><br>
+            <select id="course" name="course">
+                    <option value="">--Select Course--</option>
+                    <option value="fsd">Full Stack Developer</option>
+                    <option value="de">Data Engineer</option>
+                    <option value="fed">Front End Developer</option>
+                    <option value="ui">UI</option>
+                    <option value="ai">AI</option>
+
+            </select><br><br>
+
+            <label for="learningmode">Learning Mode *</label><br>
+
+            <input type="radio" id="online" name="learningmode" value="online">
+            <label for="online">Online</label>
+
+            <input type="radio" id="offline" name="learningmode" value="offline">
+            <label for="offline">Offline</label><br><br>
+
+            <label><b>Skills </b>(Select all that apply)</label><br><br>
+
+            <input type="checkbox" id="html" name="skills" value="html" >
+            <label for="html">HTML</label><br><br>
+
+            <input type="checkbox" id="css" name="skills" value="css" >
+            <label for="css">CSS</label><br><br>
+
+            <input type="checkbox" id="js" name="skills" value="js" >
+            <label for="js">JavaScript</label><br><br>
+
+            <input type="checkbox" id="react" name="skills" value="react" >
+            <label for="react">React</label><br><br>
+            
+            <label for="address">Address *</label><br>
+            <textarea rows="5" cols="30" id="address" name="address" placeholder="Enter your address"></textarea><br><br>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </form>
+
+    
+</body>
+</html>
